@@ -1,0 +1,279 @@
+/* Configurações Globais e de Fonte */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* --- NOVO: Layout principal em Grid --- */
+.main-layout {
+    display: grid;
+    grid-template-columns: 2.5fr 1fr; /* Coluna da esquerda é 2.5x maior que a da direita */
+    gap: 30px; /* Espaço entre as colunas */
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+/* O container da notícia não precisa mais de margem auto */
+.container {
+    width: 100%;
+    padding: 20px;
+    background-color: #fff;
+    position: relative;
+    z-index: 1;
+    box-sizing: border-box;
+}
+
+/* Estilos do Cabeçalho / Navbar */
+/* Encontre esta regra */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 25px; /* AUMENTEI AQUI (estava 10px 20px) */
+    background-color: #fff;
+    border-bottom: 1px solid #ddd;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    width: 100%;
+    box-sizing: border-box;
+}
+.navbar-left, .navbar-right, .navbar-center { display: flex; align-items: center; flex: 1; }
+.navbar-center { justify-content: center; }
+.navbar-right { justify-content: flex-end; }
+
+/* NOVO: Estilos do logo e título maior */
+/* Encontre esta regra */
+.navbar-logo {
+    height: 60px; /* AUMENTEI AQUI (estava 45px) */
+    margin-right: 15px;
+}
+/* Encontre esta regra */
+.navbar-center h1 {
+    margin: 0;
+    font-size: 46px; /* AUMENTEI AQUI (estava 38px) */
+    white-space: nowrap;
+}
+
+/* (Resto dos estilos da navbar...) */
+.hamburger-btn { font-size: 20px; background: none; border: none; cursor: pointer; margin-right: 15px; }
+.weather-info { display: flex; align-items: center; }
+.weather-info .fa-sun { font-size: 24px; color: #f2c94c; margin-right: 8px; }
+.weather-text { display: flex; flex-direction: column; font-size: 12px; line-height: 1.2; }
+
+
+/* Estilos do Menu e Overlay */
+.mobile-menu { position: fixed; top: 0; left: 0; width: 280px; height: 100%; background-color: #fff; color: #333; padding: 20px; box-shadow: 2px 0 10px rgba(0,0,0,0.2); transform: translateX(-100%); transition: transform 0.3s ease-in-out; z-index: 1001; box-sizing: border-box; }
+.mobile-menu.active { transform: translateX(0); }
+.mobile-menu .close-btn { position: absolute; top: 10px; right: 20px; font-size: 36px; color: #333; background: none; border: none; cursor: pointer; }
+.mobile-menu ul { list-style: none; padding: 0; margin-top: 60px; }
+.mobile-menu ul li { padding: 15px 0; border-bottom: 1px solid #eee; }
+.mobile-menu ul li a { color: #007bff; text-decoration: none; font-size: 18px; font-weight: bold; }
+/* NOVO: Estilo para ícones no menu */
+.mobile-menu ul li a i {
+    width: 30px; /* Alinha os textos */
+    margin-right: 10px;
+    color: #555;
+}
+.menu-overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(0, 0, 0, 0.5); z-index: 1000; opacity: 0; visibility: hidden; transition: opacity 0.3s ease-in-out, visibility 0.3s ease-in-out; }
+.menu-overlay.active { opacity: 1; visibility: visible; }
+
+
+/* --- NOVO: Estilos da Sidebar --- */
+.sidebar {
+    background-color: #fff;
+    padding: 20px;
+    box-sizing: border-box;
+}
+.sidebar h2 {
+    margin-top: 0;
+    font-size: 24px;
+    border-bottom: 2px solid #333;
+    padding-bottom: 10px;
+}
+.news-item {
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+}
+.news-item:last-child {
+    border-bottom: none;
+}
+.news-category {
+    margin: 0 0 5px 0;
+    font-size: 12px;
+    font-weight: bold;
+    color: #555;
+}
+.news-time {
+    font-weight: normal;
+    color: #888;
+}
+.news-headline {
+    font-size: 18px;
+    font-weight: bold;
+    color: #007bff;
+    text-decoration: none;
+}
+.news-headline:hover {
+    text-decoration: underline;
+}
+
+/* Conteúdo da Notícia */
+.news-content { padding: 20px; }
+.main-title { font-size: 42px; font-weight: bold; text-align: center; margin: 0 0 15px 0; }
+.subtitle { font-size: 18px; color: #666; text-align: center; margin: 0; }
+.divider { border: 0; height: 1px; background-color: #ddd; margin: 20px 0; }
+.news-meta { display: flex; justify-content: space-between; align-items: center; font-size: 14px; color: #555; margin-bottom: 20px; flex-wrap: wrap; }
+.meta-left span { margin-right: 10px; }
+.meta-right a { color: #555; font-size: 20px; margin-left: 15px; text-decoration: none; }
+.meta-right a:hover { color: #000; }
+
+/* --- NOVO: Estilos do Player de Áudio --- */
+audio {
+    display: none; /* O player nativo fica escondido */
+}
+.audio-player { display: flex; align-items: center; background-color: #f0f0f0; padding: 10px 15px; border-radius: 5px; margin-bottom: 20px; }
+.play-pause-btn { background: none; border: none; font-size: 22px; cursor: pointer; margin-right: 8px; padding: 0 5px; }
+.audio-label { font-weight: bold; margin-right: 8px; }
+.scrolling-text-container {
+    flex: 1; /* Ocupa o espaço disponível */
+    overflow: hidden; /* Esconde o texto que sai do container */
+    white-space: nowrap; /* Impede a quebra de linha */
+    position: relative;
+}
+.scrolling-text {
+    display: inline-block;
+    padding-left: 100%; /* Começa fora da tela à direita */
+    animation: scroll-left 15s linear infinite;
+}
+.audio-player .fa-volume-high { margin: 0 10px; color: #555; }
+.audio-speed { font-weight: bold; color: #777; background-color: #ddd; padding: 2px 5px; border-radius: 3px; }
+
+/* Animação do texto rolando */
+@keyframes scroll-left {
+    0% { transform: translateX(0%); }
+    100% { transform: translateX(-100%); }
+}
+
+
+/* (Resto do CSS...) */
+.main-image img { width: 100%; height: auto; }
+.main-image figcaption { font-size: 14px; color: #777; margin-top: 8px; text-align: left; }
+.news-text { margin-top: 20px; }
+.news-text p { font-size: 18px; line-height: 1.6; margin-bottom: 20px; }
+
+/* Responsividade para telas menores */
+@media (max-width: 992px) {
+    .main-layout {
+        grid-template-columns: 1fr; /* As colunas viram linhas */
+    }
+    .sidebar {
+        margin-top: 20px;
+    }
+}
+
+/* Estilos para a nova imagem no corpo do texto */
+.body-image {
+    margin: 30px 0; /* Adiciona um espaço vertical antes e depois da imagem */
+}
+
+.body-image img {
+    width: 100%;
+    height: auto;
+}
+
+.body-image figcaption {
+    font-size: 14px;
+    color: #777;
+    margin-top: 8px;
+    text-align: left;
+}
+
+/* --- ESTILOS DO FOOTER --- */
+
+/* Seção Principal Azul */
+.footer-main {
+    background-color: #0d6efd; /* Tom de azul forte */
+    color: #fff;
+    padding: 50px 30px;
+}
+
+/* Container das colunas */
+.footer-columns {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* Cria 3 colunas de tamanho igual */
+    gap: 40px; /* Espaço entre as colunas */
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-column h3 {
+    font-size: 20px;
+    margin-top: 0;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+}
+
+.footer-column h3 i {
+    margin-right: 10px;
+    font-size: 18px;
+}
+
+/* Lista de links com 2 sub-colunas */
+.footer-column .link-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    column-count: 2; /* Divide a lista em 2 colunas */
+    column-gap: 15px;
+}
+
+.footer-column .link-list li {
+    margin-bottom: 12px;
+}
+
+.footer-column a {
+    color: #fff;
+    text-decoration: none;
+    transition: text-decoration 0.2s;
+}
+
+.footer-column a:hover {
+    text-decoration: underline;
+}
+
+.view-all-link {
+    display: inline-block;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+/* Barra de Copyright */
+.footer-copyright {
+    background-color: #0a58ca; /* Tom de azul um pouco mais escuro */
+    padding: 15px;
+    text-align: center;
+    color: #f0f0f0;
+}
+
+.footer-copyright p {
+    margin: 0;
+    font-size: 14px;
+}
+
+
+/* --- AJUSTE DE RESPONSIVIDADE PARA O FOOTER --- */
+@media (max-width: 768px) {
+    .footer-columns {
+        grid-template-columns: 1fr; /* Em telas menores, as 3 colunas viram 1 só */
+    }
+
+    .footer-column .link-list {
+        column-count: 1; /* A lista de links também vira 1 coluna */
+    }
+}

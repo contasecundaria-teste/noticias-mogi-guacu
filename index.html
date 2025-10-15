@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mogi Guaçu Acontece</title>
+    <link rel="stylesheet" href="public/assets/css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+     <link rel="icon" type="image/png" href="public/assets/img/logo.jpg">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="navbar-left">
+            <button class="hamburger-btn" id="hamburger-btn"><i class="fa-solid fa-bars"></i></button>
+            <div class="weather-info">
+                <i class="fa-solid fa-sun"></i>
+                <div class="weather-text">
+                    <span>Campinas, SP</span>
+                    <span>Min. 17° / Máx. 30°</span>
+                </div>
+            </div>
+        </div>
+        <div class="navbar-center">
+            <img src="public/assets/img/logo.jpg" alt="Logo Mogi Guaçu Acontece" class="navbar-logo">
+            <h1>Mogi Guaçu Acontece</h1>
+        </div>
+        <div class="navbar-right"></div>
+    </header>
+
+    <nav class="mobile-menu" id="mobile-menu">
+        <button class="close-btn" id="close-btn">&times;</button>
+        <ul>
+            <li><a href="https://theuselessweb.com/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-house"></i> Início</a></li>
+            <li><a href="https://www.youtube.com/watch?v=ZZ5LpwO-An4" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-video"></i> Vídeos</a></li>
+            <li><a href="https://corgiorgy.com/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-images"></i> Galeria</a></li>
+            <li><a href="http://make-everything-ok.com/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-envelope"></i> Fale Conosco</a></li>
+            <li><a href="http://ismycomputeron.com/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-circle-info"></i> Sobre Nós</a></li>
+        </ul>
+    </nav>
+    
+    <div class="menu-overlay" id="menu-overlay"></div>
+
+    <div class="main-layout">
+        <main class="container">
+            <article class="news-content">
+                <h1 class="main-title">Homem é morto ao entrar por engano em favela comandada por crime organizado em Mogi Guaçu</h1>
+                <p class="subtitle">Crime ocorreu na Vila Paraíso, vítima foi socorrida pelo Samu e encaminhada para uma unidade de saúde, porém não sobreviveu.</p>
+                <hr class="divider">
+                <div class="news-meta">
+                    <div class="meta-left">
+                        <span id="current-datetime"></span>
+                        <span>Por: Redação MGA</span>
+                    </div>
+                    <div class="meta-right">
+                        <span>Compartilhe:</span>
+                        <a href="#" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i></a>
+                        <a href="#" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-telegram"></i></a>
+                        <a href="#" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-twitter"></i></a>
+                    </div>
+                </div>
+                
+                <div class="audio-player">
+                    <button class="play-pause-btn" id="play-pause-btn"><i class="fa-solid fa-play"></i></button>
+                    <span class="audio-label">Ouça:</span>
+                    <div class="scrolling-text-container">
+                        <p class="scrolling-text" id="scrolling-text">Homem é morto ao entrar por engano em favela comandada por crime organizado em Mogi Guaçu</p>
+                    </div>
+                    <i class="fa-solid fa-volume-high"></i>
+                    <span class="audio-speed">1.0x</span>
+                    <audio id="news-audio" src="public/assets/audio/bolsonaro-e-norte-bolsonaro-e-nordeste.mp3"></audio>
+                </div>
+                
+                <figure class="main-image">
+                    <img src="public/assets/img/foto1.png" alt="Descrição da imagem da notícia">
+                    <figcaption>Caso aconteceu na manhã dessa quarta-feira. (Crédito: Rede social)</figcaption>
+                </figure>
+
+                <section class="news-text">
+                    <p>Um caso de homicídio chocou moradores da Vila Paraíso, em Mogi Guaçu, no início da tarde desta quarta-feira (15). De acordo com informações preliminares, a vítima Leonardo Henrique, 24, foi alvejado por tiros após entrar por engano em uma rua do bairro, que seria controlada por uma organização criminosa, trajado com uma camiseta do Flamengo.</p>
+                    <p>Segundo relatos de testemunhas à Polícia Militar, a vítima andava a pé pelas ruas. Momentos após virar uma esquina próximo ao Bar do Santos, moradores relataram ter ouvido múltiplos disparos de arma de fogo e, em seguida, acionaram as autoridades.</p>
+                    <p>No local, equipes da Polícia Militar e do Samu (Serviço de Atendimento Móvel de Urgência) prestaram os primeiros atendimentos à vítima e o encaminharam para o Hospital São Francisco com graves ferimentos. Até o momento, nenhum suspeito foi preso.</p>
+
+                    <figure class="body-image">
+                        <img src="public/assets/img/leo.jpeg" alt="Descrição da segunda imagem da notícia">
+                        <figcaption>Nas redes sociais a vítima expressava o amor pelo time do coração. (Créditos: Rede social)</figcaption>
+                    </figure>
+
+                    <p>A principal linha de investigação da Polícia Civil aponta que a motivação do crime pode estar ligada ao fato de a vítima vestir a camiseta do Flamengo, em uma área com forte influência de uma torcida organizada rival. Agentes já estão em busca de câmeras de segurança na região do "Bar do Santos" que possam ter registrado a ação dos criminosos ou a rota de fuga.</p>
+                    <p>A Polícia Militar isolou o local para os procedimentos da Polícia Científica. O corpo de Leonardo Henrique foi encaminhado ao IML (Instituto Médico Legal) para os exames necessários. O caso foi registrado na CPJ (Central de Polícia Judiciária) de Mogi Guaçu como homicídio qualificado e seguirá sob investigação.</p>
+                </section>
+                
+            </article>
+        </main>
+
+        <aside class="sidebar">
+            <h2>Últimas notícias</h2>
+            <div class="latest-news-list">
+                <div class="news-item">
+                    <p class="news-category">Reveleção!<span class="news-time">• Há 56 minutos</span></p>
+                    <a href="https://eelslap.com/" target="_blank" rel="noopener noreferrer" class="news-headline">Acidente no Morro do TG há mais de 10 anos, envolvendo Lana Klen teve novas revelações.</a>
+                </div>
+                <div class="news-item">
+                    <p class="news-category">SAÚDE <span class="news-time">• Há 1 hora</span></p>
+                    <a href="https://endless.horse/" target="_blank" rel="noopener noreferrer" class="news-headline">Preço do paiero de menta será reduzido até o fim do ano, segundo Prefeitura.</a>
+                </div>
+                <div class="news-item">
+                    <p class="news-category">PERFIL <span class="news-time">• Há 2 horas</span></p>
+                    <a href="https://cat-bounce.com/" target="_blank" rel="noopener noreferrer" class="news-headline">Homem morto por engano é investigado por participação no acidente ocorrido há 10 anos no Morro do TG</a>
+                </div>
+            </div>
+        </aside>
+    </div>
+    <footer class="site-footer">
+    <div class="footer-main">
+        <div class="footer-columns">
+            
+            <div class="footer-column">
+                <h3><i class="fa-solid fa-newspaper"></i> Editorias</h3>
+                <ul class="link-list">
+                    <li><a href="https://pointerpointer.com/" target="_blank" rel="noopener noreferrer">Agricultura</a></li>
+                    <li><a href="https://isitchristmas.com/" target="_blank" rel="noopener noreferrer">Cidades</a></li>
+                    <li><a href="http://www.staggeringbeauty.com/" target="_blank" rel="noopener noreferrer">Direitos Humanos</a></li>
+                    <li><a href="https://theuselessweb.com/" target="_blank" rel="noopener noreferrer">Geral</a></li>
+                    <li><a href="https://cat-bounce.com/" target="_blank" rel="noopener noreferrer">Meio Ambiente</a></li>
+                    <li><a href="https://endless.horse/" target="_blank" rel="noopener noreferrer">Câmara dos Deputados</a></li>
+                    <li><a href="https://corgiorgy.com/" target="_blank" rel="noopener noreferrer">Cultura</a></li>
+                    <li><a href="https://eelslap.com/" target="_blank" rel="noopener noreferrer">Esportes</a></li>
+                    <li><a href="http://make-everything-ok.com/" target="_blank" rel="noopener noreferrer">Justiça</a></li>
+                    <li><a href="http://ismycomputeron.com/" target="_blank" rel="noopener noreferrer">Senado Federal</a></li>
+                </ul>
+                <a href="https://theuselessweb.com/" target="_blank" rel="noopener noreferrer" class="view-all-link">Ver todos</a>
+            </div>
+
+            <div class="footer-column">
+                <h3><i class="fa-solid fa-blog"></i> Blogs e colunas</h3>
+                <ul class="link-list">
+                    <li><a href="https://isitchristmas.com/" target="_blank" rel="noopener noreferrer">Alô Terapia</a></li>
+                    <li><a href="http://www.staggeringbeauty.com/" target="_blank" rel="noopener noreferrer">Comida Boa e Saudável</a></li>
+                    <li><a href="https://pointerpointer.com/" target="_blank" rel="noopener noreferrer">Descomplicando a Mente</a></li>
+                    <li><a href="https://corgiorgy.com/" target="_blank" rel="noopener noreferrer">Leilão Zatum</a></li>
+                    <li><a href="https://eelslap.com/" target="_blank" rel="noopener noreferrer">Poder Zatum</a></li>
+                    <li><a href="https://cat-bounce.com/" target="_blank" rel="noopener noreferrer">Campinas com o Economi...</a></li>
+                    <li><a href="http://make-everything-ok.com/" target="_blank" rel="noopener noreferrer">Concurso Público 2025</a></li>
+                    <li><a href="https://endless.horse/" target="_blank" rel="noopener noreferrer">Empreendedorismo Femini...</a></li>
+                    <li><a href="https://theuselessweb.com/" target="_blank" rel="noopener noreferrer">Liderança, com João Cleto</a></li>
+                    <li><a href="http://ismycomputeron.com/" target="_blank" rel="noopener noreferrer">Política da Região de Cam...</a></li>
+                </ul>
+                <a href="https://theuselessweb.com/" target="_blank" rel="noopener noreferrer" class="view-all-link">Ver todos</a>
+            </div>
+
+            <div class="footer-column">
+                <h3><i class="fa-solid fa-link"></i> Links</h3>
+                <ul class="link-list">
+                    <li><a href="https://pointerpointer.com/" target="_blank" rel="noopener noreferrer">Classificados</a></li>
+                    <li><a href="http://make-everything-ok.com/" target="_blank" rel="noopener noreferrer">Fale conosco</a></li>
+                    <li><a href="https://theuselessweb.com/" target="_blank" rel="noopener noreferrer">Últimas notícias</a></li>
+                    <li><a href="https://eelslap.com/" target="_blank" rel="noopener noreferrer">Zatum</a></li>
+                    <li><a href="https://isitchristmas.com/" target="_blank" rel="noopener noreferrer">Enquetes</a></li>
+                    <li><a href="https://corgiorgy.com/" target="_blank" rel="noopener noreferrer">Galerias</a></li>
+                    <li><a href="https://www.youtube.com/watch?v=ZZ5LpwO-An4" target="_blank" rel="noopener noreferrer">Vídeos</a></li>
+                    <li><a href="http://www.staggeringbeauty.com/" target="_blank" rel="noopener noreferrer">Mídia Kit Zatum</a></li>
+                </ul>
+                <a href="https://theuselessweb.com/" target="_blank" rel="noopener noreferrer" class="view-all-link">Ver todos</a>
+            </div>
+
+        </div>
+    </div>
+    <div class="footer-copyright">
+        <p>© Copyright 2025 - Mogi Guaçu Acontece - Todos os direitos reservados</p>
+    </div>
+</footer>
+
+    <script src="public/assets/js/main.js"></script>
+</body>
+</html>
